@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>losowe passaty</title>
+    <link rel="stylesheet" href="passaty.css">
+    <link rel="icon" type="image/x-icon" href="foty/logomale.jpg">
+</head>
+<body>
+   <h1>Losowa fotka passacika dla cb (:</h1>
+   <h4>passat to krul drug</h4>
+   <img id="losfoto" src="" alt=""><br>
+   <button type="button" onclick="losujfote()"></button>
+   <script>
+    const foty = [
+   "foty/passat1.jpg",
+   "foty/passat2.jpg",
+   "foty/passat3.webp",
+   "foty/passat4.webp",
+   "foty/passat5.webp",
+   "foty/passat6.jpg",
+   "foty/passat7.jpg",
+   "foty/passat8.jpg",
+   "foty/passatb9.jpg",
+   "foty/passat10.jpg",
+   "foty/passat11.jpg",
+   "foty/passat12.jpg",
+   "foty/passat13.jpg",
+   "foty/passat14.jpg",
+   "foty/passat15.jpg",
+   "foty/passat16.jpg",
+   "foty/passat17.jpg",
+   "foty/passat18.jpg",
+   "foty/passat19.jpg",
+   "foty/passat20.jpg",
+   "foty/passat21.jpg",
+   "foty/passat22.jpg",
+   "foty/passat23.jpg",
+   "foty/passat24.jpg",
+   "foty/passat25.jpg",
+   "foty/passat26.jpg",
+   "foty/passat27.jpg",
+
+   
+
+
+
+
+    ];
+    function losujfote(){
+        const index = Math.floor(Math.random() *foty.length);
+        document.getElementById("losfoto").src = foty[index];
+
+    }
+   </script>
+   <!--to napisał ja, swistak(szostak kacper) pozdro ps.passat to najlepsze co spotkało ludzkość-->
+</body>
+</html>
